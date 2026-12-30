@@ -6,5 +6,5 @@
 <a href="https://github.com/Just-Simple0/FoodBank-POS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/FoodBank-POS-dark.svg"><img src="assets/FoodBank-POS-light.svg" width="49%" alt="FoodBank POS"></picture></a>
 <a href="https://github.com/Just-Simple0/ai-top-100-2026-cs-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/AI-TOP-100-dark.svg"><img src="assets/AI-TOP-100-light.svg" width="49%" alt="AI_TOP_100 2026"></picture></a>
 <a href="https://github.com/Just-Simple0/LG-Aimers-Pitch-Control"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/LG-Aimers-Pitch-Control-dark.svg"><img src="assets/LG-Aimers-Pitch-Control-light.svg" width="49%" alt="LG Aimers"></picture></a>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/next-study-library-dark.svg"><img src="assets/next-study-library-light.svg" width="49%" alt="Next: study library"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/Mosil-dark.svg"><img src="assets/Mosil-light.svg" width="49%" alt="Mosil"></picture>
 </p>
