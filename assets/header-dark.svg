@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-label="Just Simple">
+<rect width="1280" height="340" rx="28" fill="#111827"/>
+<circle cx="1085" cy="170" r="96" fill="#1E2748" opacity="0.55"/>
+<path d="M1085 170L962 88" fill="none" stroke="#273247" stroke-width="3"/><path d="M1085 170L1196 82" fill="none" stroke="#273247" stroke-width="3"/><path d="M1085 170L1210 250" fill="none" stroke="#273247" stroke-width="3"/><path d="M1085 170L975 262" fill="none" stroke="#273247" stroke-width="3"/>
+<rect x="1045" y="130" width="80" height="80" rx="20" fill="#8C9BFF"/>
+<path d="M1068 155l18 15l-18 15M1092 188h16" fill="none" stroke="#111827" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="936" y="62" width="52" height="52" rx="14" fill="#182235" stroke="#273247" stroke-width="3"/><circle cx="962" cy="88" r="7" fill="#8C9BFF"/><rect x="1170" y="56" width="52" height="52" rx="14" fill="#182235" stroke="#273247" stroke-width="3"/><circle cx="1196" cy="82" r="7" fill="#8C9BFF"/><rect x="1184" y="224" width="52" height="52" rx="14" fill="#182235" stroke="#273247" stroke-width="3"/><circle cx="1210" cy="250" r="7" fill="#8C9BFF"/><rect x="949" y="236" width="52" height="52" rx="14" fill="#182235" stroke="#273247" stroke-width="3"/><circle cx="975" cy="262" r="7" fill="#8C9BFF"/>
+<text x="72" y="108" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" letter-spacing="4" fill="#8C9BFF">BUILDING SMALL TOOLS THAT GET USED</text>
+<text x="68" y="200" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="92" font-weight="800" letter-spacing="-2" fill="#F3F4F6">Just Simple</text>
+<text x="72" y="262" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="32" font-weight="500" fill="#9AA8BF">AI 에이전트 도구와 실제로 쓰는 앱을 만듭니다</text></svg>
