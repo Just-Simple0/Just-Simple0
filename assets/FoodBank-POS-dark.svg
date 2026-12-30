@@ -3,6 +3,6 @@
 <text x="36" y="56" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" letter-spacing="2" fill="#8C9BFF">04</text>
 <path d="M560 58L582 36M566 36H582V52" fill="none" stroke="#9AA8BF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="36" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="40" font-weight="800" letter-spacing="-0.5" fill="#F3F4F6">FoodBank POS</text>
-<text x="36" y="152" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="25" fill="#9AA8BF">푸드마켓의 물품 제공과</text>
-<text x="36" y="186" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="25" fill="#9AA8BF">고객·통계를 관리하는 POS</text>
+<text x="36" y="152" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="25" fill="#9AA8BF">A local POS for a food market:</text>
+<text x="36" y="186" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="25" fill="#9AA8BF">handouts, customers, stats</text>
 <circle cx="43" cy="228" r="7" fill="#3178C6"/><text x="60" y="235" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" fill="#9AA8BF">TypeScript</text></svg>
